@@ -1,0 +1,36 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configuración de editores
+.vscode/
+.idea/
+
+# Dependencias
+node_modules/
+
+# Archivos temporales
+*.log
+*.tmp
+temp/
+tmp/
+
+# Variables de entorno y datos privados
+.env
+.env.*
+!.env.example
+
+# Archivos de configuración local
+*.local
+
+# Archivos de compilación
+dist/
+build/
+
+# Caché
+.cache/
+.parcel-cache/
+
+# Git
+.git/
