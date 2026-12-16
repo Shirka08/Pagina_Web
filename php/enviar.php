@@ -30,7 +30,7 @@ $motivo = trim($_POST["motivo"] ?? "");
 if (
     $titulo === "" ||
     $autor === "" ||
-    !in_array($tipo, ["libro", "manga", "comic", "revista"], true) ||
+    !in_array($tipo, ["libro", "manga", "comic", "webtoon"], true) ||
     !is_array($generos) ||
     count($generos) === 0
 ) {
