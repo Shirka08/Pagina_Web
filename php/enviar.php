@@ -4,9 +4,9 @@ use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;
 
 // Cargar PHPMailer
-require __DIR__ . "/PHPMailer/src/Exception.php";
-require __DIR__ . "/PHPMailer/src/PHPMailer.php";
-require __DIR__ . "/PHPMailer/src/SMTP.php";
+require __DIR__ . "/src/Exception.php";
+require __DIR__ . "/src/PHPMailer.php";
+require __DIR__ . "/src/SMTP.php";
 
 // Cargar configuración
 $config = require __DIR__ . "/config.php";
