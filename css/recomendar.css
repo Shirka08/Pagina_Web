@@ -1,0 +1,44 @@
+main {
+    max-width: 700px;
+    margin: auto;
+}
+
+form {
+    background-color: #383838;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+form > label {
+    display: block;
+    margin-top: 20px;
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border-radius: 6px;
+    border: none;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.generos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 12px;
+}
+
+button {
+    margin-top: 25px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recomendar una lectura</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/recomendar.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Recomienda una lectura</h1>
+        <p>Ayúdanos a ampliar nuestra biblioteca.</p>
+    </header>
+
+    <main>
+
+        <form action="php/enviar.php" method="POST">
+
+            <h2>Información del contenido</h2>
+
+            <!-- Título -->
+            <label for="titulo">Título:</label>
+            <input type="text" id="titulo" name="titulo" required>
+
+            <!-- Tipo -->
+            <label>Tipo de contenido:</label>
+
+            <div>
+                <label>
+                    <input type="radio" name="tipo" value="libro" required>
+                    Libro
+                </label>
+
+                <label>
+                    <input type="radio" name="tipo" value="manga">
+                    Manga
+                </label>
+                <label>
+                    <input type="radio" name="tipo" value="comic">
+                    Cómic
+                </label>
+                <label>
+                    <input type="radio" name="tipo" value="revista">
+                    Webtoon
+                </label>
+            </div>
+
+            <!-- Autor -->
+            <label for="autor">Autor:</label>
+            <input type="text" id="autor" name="autor" required>
+
+            <!-- Géneros -->
+            <label>Géneros:</label>
+
+            <div class="generos">
+
+                <label><input type="checkbox" name="genero[]" value="fantasia"> Fantasía</label>
+
+                <label><input type="checkbox" name="genero[]" value="romance"> Romance</label>
+
+                <label><input type="checkbox" name="genero[]" value="terror"> Terror</label>
+
+                <label><input type="checkbox" name="genero[]" value="misterio"> Misterio</label>
+
+                <label><input type="checkbox" name="genero[]" value="aventura"> Aventura</label>
+
+                <label><input type="checkbox" name="genero[]" value="drama"> Drama</label>
+
+                <label><input type="checkbox" name="genero[]" value="ciencia-ficcion"> Ciencia ficción</label>
+
+                <label><input type="checkbox" name="genero[]" value="mitologia"> Mitología</label>
+
+            </div>
+
+            <!-- Año -->
+            <label for="anio">Año de publicación:</label>
+            <input type="number" id="anio" name="anio">
+
+            <!-- Sinopsis -->
+            <label for="sinopsis">Sinopsis:</label>
+            <textarea id="sinopsis" name="sinopsis" rows="5"></textarea>
+
+            <!-- Portada -->
+            <label for="portada">Portada (opcional):</label>
+            <input type="file" id="portada" name="portada" accept="image/*">
+
+            <h2>Tu recomendación</h2>
+
+            <!-- Nombre -->
+            <label for="nombre">Tu nombre (opcional):</label>
+            <input type="text" id="nombre" name="nombre">
+
+            <!-- Motivo -->
+            <label for="motivo">¿Por qué lo recomiendas?</label>
+            <textarea id="motivo" name="motivo" rows="4"></textarea>
+
+            <!-- Enviar -->
+            <button type="submit">Enviar recomendación</button>
+
+        </form>
+
+        <p id="mensaje"></p>
+
+    </main>
+
+    
+</body>
+</html>
