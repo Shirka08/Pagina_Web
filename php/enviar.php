@@ -47,6 +47,8 @@ try {
 
     // Configuración SMTP
     $mail->isSMTP();
+    $mail->SMTPDebug = 2;
+    $mail->Debugoutput = 'html';
     $mail->Host = $config["servidor"];
     $mail->SMTPAuth = true;
     $mail->Username = $config["usuario"];
