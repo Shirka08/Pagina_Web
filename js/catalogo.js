@@ -7,7 +7,21 @@ const catalogo = [
         generos: ["fantasia", "aventura"],
         autor: "Autor A",
         portada: "img/portadas/reino.jpg",
-        sinopsis: "Adolescentes descubren que tienen poderes y los internan en un instituto para estudiarlos, se juntan y se rebelan"
+        sinopsis: "Adolescentes descubren que tienen poderes y los internan en un instituto para estudiarlos, se juntan y se rebelan",
+        disponibilidad: {
+            digital: [
+                {
+                    nombre: "Google Books",
+                    enlace: "https://books.google.com/"
+                }
+            ],
+            fisico: [
+                {
+                    nombre: "Librería",
+                    enlace: "https://www.casadellibro.com/"
+                }
+            ]
+        }
     },
 
     {
@@ -39,36 +53,5 @@ const catalogo = [
         portada: "img/portadas/darkworld.jpg",
         sinopsis: "Un misterio en un mundo oscuro."
     },
-    {
-    id: 1,
-    titulo: "El reino perdido",
-    tipo: "libro",
-
-    generos: ["fantasia", "aventura"],
-
-    autor: "Autor A",
-
-    portada: "img/portadas/reino.jpg",
-
-    sinopsis: "Una aventura en un mundo fantástico.",
-
-    disponibilidad: {
-
-        digital: [
-            {
-                nombre: "Google Books",
-                enlace: "https://books.google.com/"
-            }
-        ],
-
-        fisico: [
-            {
-                nombre: "Librería",
-                enlace: "https://www.casadellibro.com/"
-            }
-        ]
-
-    }
-}
 
 ];
