@@ -257,6 +257,7 @@ form {
     width: clamp(58px, 8vw, 96px);
     height: clamp(58px, 8vw, 96px);
     object-fit: contain;
+    border-radius: 14px;
     flex: 0 0 auto;
 }
 
