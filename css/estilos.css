@@ -1,23 +1,200 @@
+:root {
+    --fondo: #171214;
+    --fondo-panel: rgba(37, 27, 30, 0.94);
+    --borgona: #481c2b;
+    --borgona-claro: #6b3041;
+    --dorado: #b89a62;
+    --dorado-claro: #d7bd88;
+    --marfil: #e8dfd0;
+    --texto-suave: #bdb1a5;
+}
+
 * {
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
+    position: relative;
+    min-height: 100vh;
     margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #222;
-    color: white;
+    padding: 0;
+    color: var(--marfil);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.7;
+    background-color: var(--fondo);
+    background-image:
+        radial-gradient(ellipse at 50% 0%, rgba(105, 54, 65, 0.25), transparent 55%),
+        repeating-linear-gradient(3deg, rgba(255, 255, 255, 0.018) 0, rgba(255, 255, 255, 0.018) 1px, transparent 1px, transparent 5px),
+        repeating-linear-gradient(93deg, rgba(0, 0, 0, 0.12) 0, rgba(0, 0, 0, 0.12) 1px, transparent 1px, transparent 7px);
+}
+
+/* Marco ornamental que rodea toda la página */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 12px;
+    z-index: 10;
+    border: 1px solid rgba(184, 154, 98, 0.42);
+    outline: 1px solid rgba(184, 154, 98, 0.16);
+    outline-offset: 4px;
+    pointer-events: none;
+}
+
+header,
+main {
+    position: relative;
+    z-index: 1;
 }
 
 header {
+    padding: 48px 24px 34px;
     text-align: center;
-    padding: 30px;
+    border-bottom: 1px solid rgba(184, 154, 98, 0.45);
+    background: linear-gradient(180deg, rgba(20, 14, 17, 0.7), rgba(20, 14, 17, 0.12));
+}
+
+header::after {
+    content: "✦  ❧  ✦";
+    display: block;
+    margin-top: 12px;
+    color: var(--dorado);
+    font-size: 19px;
+    letter-spacing: 8px;
+}
+
+h1,
+h2,
+h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: normal;
+    line-height: 1.25;
+}
+
+h1 {
+    margin: 0;
+    color: var(--dorado-claro);
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    letter-spacing: 0.07em;
+    text-shadow: 0 3px 14px rgba(0, 0, 0, 0.75);
+}
+
+h2 {
+    color: var(--dorado-claro);
+    letter-spacing: 0.035em;
+}
+
+h3 {
+    color: var(--dorado-claro);
+}
+
+header p {
+    margin: 12px 0 0;
+    color: var(--texto-suave);
+    font-style: italic;
 }
 
 main {
-    padding: 30px;
+    width: min(1050px, calc(100% - 64px));
+    margin: 42px auto 70px;
+}
+
+a {
+    color: var(--dorado-claro);
+    text-decoration-color: rgba(184, 154, 98, 0.55);
+    text-underline-offset: 4px;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #fff0c9;
 }
 
 button {
+    color: #21171a;
+    background: linear-gradient(135deg, var(--dorado-claro), var(--dorado));
+    border: 1px solid #d6bd8b;
+    border-radius: 3px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1rem;
+    letter-spacing: 0.04em;
     cursor: pointer;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+button:hover {
+    filter: brightness(1.12);
+    transform: translateY(-2px);
+}
+
+input,
+textarea {
+    color: var(--marfil);
+    background: rgba(17, 13, 15, 0.88);
+    border: 1px solid rgba(184, 154, 98, 0.42);
+    font: inherit;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid rgba(215, 189, 136, 0.55);
+    outline-offset: 2px;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: var(--dorado);
+}
+
+label {
+    color: var(--marfil);
+}
+
+form {
+    color: var(--marfil);
+    background: var(--fondo-panel);
+    border: 1px solid rgba(184, 154, 98, 0.62);
+    border-radius: 5px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.38), inset 0 0 0 5px rgba(184, 154, 98, 0.045);
+}
+
+#detalle,
+#informacion,
+.digital,
+.fisico {
+    background: var(--fondo-panel);
+    border: 1px solid rgba(184, 154, 98, 0.55);
+    border-radius: 5px;
+    padding: 28px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+#detalle img,
+#informacion img {
+    display: block;
+    max-width: min(260px, 100%);
+    max-height: 380px;
+    object-fit: cover;
+    margin: 0 auto 24px;
+    border: 2px solid var(--dorado);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+}
+
+@media (max-width: 600px) {
+    body::before {
+        inset: 7px;
+        outline-offset: 2px;
+    }
+
+    header {
+        padding: 38px 20px 28px;
+    }
+
+    main {
+        width: calc(100% - 42px);
+        margin-top: 28px;
+    }
 }
