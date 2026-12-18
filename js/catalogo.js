@@ -5,7 +5,7 @@ const catalogo = [
         titulo: "Antiheroes",
         tipo: "libro",
         generos: ["fantasia", "aventura"],
-        autor: "Autor A",
+        autor: "2 autoras",
         portada: "img/portadas/reino.jpg",
         sinopsis: "Adolescentes descubren que tienen poderes y los internan en un instituto para estudiarlos, se juntan y se rebelan",
         disponibilidad: {
@@ -26,12 +26,12 @@ const catalogo = [
 
     {
         id: 2,
-        titulo: "Corazones rotos",
+        titulo: "Corazones de tinta",
         tipo: "libro",
-        generos: ["romance", "drama"],
+        generos: ["romance", "fantasia", "aventura"],
         autor: "Autor B",
         portada: "img/portadas/corazones.jpg",
-        sinopsis: "Una historia sobre el amor."
+        sinopsis: "Un lector tiene la capacidad de leer en voz alta y sacar a los personajes de sus hsitorias."
     },
 
     {
