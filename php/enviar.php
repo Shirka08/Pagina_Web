@@ -85,8 +85,7 @@ try {
 } catch (Exception $error) {
 
     error_log($mail->ErrorInfo);
-    echo "No se ha podido enviar la recomendación. Inténtalo más tarde.";
+    echo "Error al enviar: " . htmlspecialchars($mail->ErrorInfo);
 
 }
-
 ?>
