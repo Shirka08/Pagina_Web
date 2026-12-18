@@ -2,12 +2,12 @@ const catalogo = [
 
     {
         id: 1,
-        titulo: "El reino perdido",
+        titulo: "Antiheroes",
         tipo: "libro",
         generos: ["fantasia", "aventura"],
         autor: "Autor A",
         portada: "img/portadas/reino.jpg",
-        sinopsis: "Una aventura en un mundo fantástico."
+        sinopsis: "Adolescentes descubren que tienen poderes y los internan en un instituto para estudiarlos, se juntan y se rebelan"
     },
 
     {
