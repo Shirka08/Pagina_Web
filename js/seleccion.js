@@ -11,7 +11,7 @@ formulario.addEventListener("submit", function(event) {
 
     // Recoger los géneros seleccionados
     const generos = document.querySelectorAll(
-        'input[name="genero"]:checked'
+        'input[name="genero[]"]:checked'
     );
 
     // Crear la dirección de resultados
