@@ -242,3 +242,39 @@ form {
         font-size: 0.78rem;
     }
 }
+
+
+/* Emblemas que flanquean el título de la Biblioteca */
+.titulo-con-emblemas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(12px, 2.5vw, 30px);
+}
+
+.emblema-titulo {
+    display: block;
+    width: clamp(58px, 8vw, 96px);
+    height: clamp(58px, 8vw, 96px);
+    object-fit: contain;
+    flex: 0 0 auto;
+}
+
+.emblema-derecho {
+    transform: scaleX(-1);
+}
+
+.titulo-con-emblemas h1 {
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .titulo-con-emblemas {
+        gap: 8px;
+    }
+
+    .emblema-titulo {
+        width: clamp(42px, 12vw, 60px);
+        height: clamp(42px, 12vw, 60px);
+    }
+}
