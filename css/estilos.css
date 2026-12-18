@@ -198,3 +198,47 @@ form {
         margin-top: 28px;
     }
 }
+
+
+/* Menú principal compartido */
+.menu-navegacion {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 24px auto 0;
+}
+
+.menu-navegacion a {
+    display: inline-block;
+    padding: 8px 19px;
+    color: var(--dorado-claro);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.88rem;
+    letter-spacing: 0.09em;
+    border: 1px solid rgba(184, 154, 98, 0.55);
+    background: rgba(37, 27, 30, 0.72);
+    transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.menu-navegacion a:hover,
+.menu-navegacion a:focus-visible {
+    color: #21171a;
+    background: var(--dorado-claro);
+    border-color: var(--dorado-claro);
+    transform: translateY(-2px);
+    outline: none;
+}
+
+@media (max-width: 600px) {
+    .menu-navegacion {
+        gap: 8px;
+    }
+
+    .menu-navegacion a {
+        padding: 7px 12px;
+        font-size: 0.78rem;
+    }
+}
