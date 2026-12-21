@@ -334,3 +334,63 @@ form {
     color: #FFFFFF;
     text-decoration: underline;
 }
+
+
+/* Adaptación general a móviles */
+@media (max-width: 600px) {
+
+    html, body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    header {
+        padding: 30px 16px 24px;
+    }
+
+    h1 {
+        font-size: clamp(1.45rem, 7vw, 2.15rem);
+    }
+
+    main {
+        width: calc(100% - 32px);
+        margin: 24px auto 42px;
+    }
+
+    #detalle,
+    #informacion,
+    .digital,
+    .fisico {
+        padding: 18px;
+    }
+
+    .menu-navegacion {
+        gap: 7px;
+    }
+
+    .menu-navegacion a {
+        padding: 9px 11px;
+        font-size: 0.72rem;
+    }
+
+    .site-footer {
+        flex-wrap: wrap;
+        gap: 6px 14px;
+        padding: 12px 18px;
+        text-align: center;
+    }
+
+    img, video, iframe {
+        max-width: 100%;
+    }
+
+    button {
+        min-height: 44px;
+        max-width: 100%;
+    }
+
+    input, textarea, select {
+        max-width: 100%;
+        font-size: 16px;
+    }
+}
