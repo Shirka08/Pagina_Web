@@ -20,7 +20,6 @@ tmp/
 .env
 .env.*
 !.env.example
-php/config.php
 
 # Archivos de configuración local
 *.local
