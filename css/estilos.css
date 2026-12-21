@@ -293,16 +293,7 @@ form {
     font-family: Orbitron;
     font-size: 0.75em;
 }
-.om-footer {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
-    background-color: #575042;
-    color: #FFFFFF;
-    font-family: Orbitron;
-    font-size: 0.75em;
-}
+
 /* ==========================
    11. ENLACES DEL FOOTER
    ========================== */
