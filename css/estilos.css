@@ -279,3 +279,58 @@ form {
         height: clamp(42px, 12vw, 60px);
     }
 }
+/* ==========================
+   10. FOOTER
+   ========================== */
+
+.site-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background-color: rgba(82, 43, 38, 0.16);
+    color: #967b48;
+    font-family: Orbitron;
+    font-size: 0.75em;
+}
+.om-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background-color: #575042;
+    color: #FFFFFF;
+    font-family: Orbitron;
+    font-size: 0.75em;
+}
+/* ==========================
+   11. ENLACES DEL FOOTER
+   ========================== */
+
+.site-footer a {
+    color: #c7a15b;
+    text-decoration: none;
+}
+
+.site-footer a:visited {
+    color: #D7C1C8;
+}
+
+.site-footer a:hover {
+    color: #b34e0b;
+    text-decoration: underline;
+}
+
+.om-footer a {
+    color: #1065db;
+    text-decoration: none;
+}
+
+.om-footer a:visited {
+    color: #eb2262;
+}
+
+.om-footer a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
