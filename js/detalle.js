@@ -15,6 +15,10 @@ if (contenido) {
         ? `<img src="${contenido.portada}" alt="Portada de ${contenido.titulo}">`
         : "";
 
+    const informacionColeccion = contenido.tipo === "manga"
+        ? `<p>Tomos de la colección: ${contenido.tomosColeccion}</p>`
+        : `<p>Número de colección: ${contenido.numeroColeccion}</p>`;
+
     detalle.innerHTML = `
         ${imagen}
         <h2>${contenido.titulo}</h2>
@@ -22,7 +26,7 @@ if (contenido) {
         <p>Autor: ${contenido.autor}</p>
         <p>Géneros: ${contenido.generos.join(", ")}</p>
         <p>Colección: ${contenido.coleccion}</p>
-        <p>Número de colección: ${contenido.numeroColeccion}</p>
+        ${informacionColeccion}
         <p>Sinopsis: ${contenido.sinopsis}</p>
         <h3>Disponibilidad</h3>
         <p>Física: ${contenido.disponibilidad.fisica}</p>
