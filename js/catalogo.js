@@ -627,3 +627,13 @@ anadirObras(
     ["aventura", "ciencia-ficcion", "misterio"],
     "Relato o novela corta de Julio Verne, publicado originalmente en prensa o reunido posteriormente en recopilaciones."
 );
+
+
+// Alexandre Dumas: novela independiente
+anadirObras(
+    ["El conde de Montecristo"],
+    "",
+    "Alexandre Dumas",
+    ["aventura", "drama", "historico"],
+    "Edmond Dantès, traicionado y encarcelado injustamente, busca reconstruir su vida y hacer justicia tras escapar."
+);
