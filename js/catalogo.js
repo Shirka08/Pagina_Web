@@ -290,8 +290,7 @@ anadirObras([
 anadirObras([
     "El enigmático señor Quin", "Parker Pyne investiga",
     "El misterio de Listerdale", "Problemas en Pollensa",
-    "Testigo de cargo", "Poirot investiga", "El misterio de la guía de ferrocarriles: relatos",
-    "Los perros de Riga"
+    "Testigo de cargo", "Poirot investiga"
 ], "Relatos de Agatha Christie", "Agatha Christie", generosChristie, "Recopilación de relatos de misterio y detectives escritos por Agatha Christie.");
 
 // ======================================================
@@ -330,7 +329,7 @@ anadirObras([
     "Los hechos de Raffles Haw", "La gran sombra", "Los refugiados",
     "El parásito", "Las cartas de Stark Munro", "Rodney Stone",
     "Uncle Bernac", "La tragedia de Korosko", "Un dúo con coro ocasional",
-    "Sir Nigel", "La tragedia de Korosko"
+    "Sir Nigel"
 ], "", "Arthur Conan Doyle", ["aventura", "historico", "drama"], "Novela de Arthur Conan Doyle fuera de las series de Sherlock Holmes y el profesor Challenger.");
 
 // Recopilaciones de relatos de otros personajes y temas
