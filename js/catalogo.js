@@ -637,3 +637,185 @@ anadirObras(
     ["aventura", "drama", "historico"],
     "Edmond Dantès, traicionado y encarcelado injustamente, busca reconstruir su vida y hacer justicia tras escapar."
 );
+
+
+// ======================================================
+// MARK TWAIN (Samuel Langhorne Clemens)
+// Novelas, libros de viajes, memorias y recopilaciones.
+// ======================================================
+
+const generosTwain = ["aventura", "drama", "comedia"];
+
+anadirObras(
+    [
+        "Las aventuras de Tom Sawyer",
+        "Las aventuras de Huckleberry Finn",
+        "Tom Sawyer en el extranjero",
+        "Tom Sawyer detective"
+    ],
+    "Ciclo de Tom Sawyer y Huckleberry Finn",
+    "Mark Twain",
+    ["aventura", "comedia"],
+    "Historias de Tom Sawyer y Huckleberry Finn, dos muchachos que viven aventuras a orillas del río Misisipi."
+);
+
+anadirObras(
+    [
+        "La edad dorada",
+        "El príncipe y el mendigo",
+        "Un yanqui en la corte del rey Arturo",
+        "El pretendiente americano",
+        "Wilson cabezahueca",
+        "Recuerdos personales de Juana de Arco",
+        "La historia de un caballo",
+        "El forastero misterioso",
+        "Los gemelos extraordinarios",
+        "La tragedia de Wilson cabezahueca"
+    ],
+    "Otras novelas de Mark Twain",
+    "Mark Twain",
+    generosTwain,
+    "Novela de Mark Twain que combina humor, crítica social y observación de la sociedad de su época."
+);
+
+anadirObras(
+    [
+        "Los inocentes en el extranjero",
+        "Pasando fatigas",
+        "Una vida dura",
+        "Un vagabundo en el extranjero",
+        "Vida en el Misisipi",
+        "Siguiendo el Ecuador",
+        "A través de la India",
+        "El viaje de los señores Brown"
+    ],
+    "Libros de viajes de Mark Twain",
+    "Mark Twain",
+    ["aventura", "historico", "comedia"],
+    "Crónicas de viajes de Mark Twain, con observaciones humorísticas sobre los lugares, las costumbres y las personas que conoció."
+);
+
+anadirObras(
+    [
+        "Autobiografía de Mark Twain",
+        "La vida en el Misisipi",
+        "Recuerdos de una niña dorada",
+        "La conspiración de los recuerdos"
+    ],
+    "Memorias y autobiografía de Mark Twain",
+    "Mark Twain",
+    ["historico", "drama"],
+    "Textos autobiográficos y recuerdos de Mark Twain sobre su vida y su época."
+);
+
+anadirObras(
+    [
+        "La célebre rana saltarina del condado de Calaveras y otros relatos",
+        "Bocetos nuevos y antiguos",
+        "Cuentos humorísticos",
+        "El billete de un millón de libras y otros relatos",
+        "El hombre que corrompió Hadleyburg y otros relatos",
+        "La herencia de treinta mil dólares y otros relatos",
+        "El diario de Adán y otros relatos",
+        "El diario de Eva",
+        "El elefante blanco robado y otros relatos",
+        "¿Qué es el hombre? y otros ensayos",
+        "Cómo contar una historia y otros ensayos",
+        "Cartas desde la Tierra",
+        "Discursos de Mark Twain"
+    ],
+    "Relatos, ensayos y otros escritos de Mark Twain",
+    "Mark Twain",
+    ["comedia", "drama", "misterio"],
+    "Recopilación de relatos, textos humorísticos, ensayos y escritos de Mark Twain."
+);
+
+// ======================================================
+// WILLIAM SHAKESPEARE
+// Obras teatrales, poemas y sonetos.
+// ======================================================
+
+// Comedias y obras de clasificación mixta.
+anadirObras(
+    [
+        "A buen fin no hay mal principio",
+        "A vuestro gusto",
+        "La comedia de las equivocaciones",
+        "Cimbelino",
+        "Trabajos de amor perdidos",
+        "Medida por medida",
+        "El mercader de Venecia",
+        "Las alegres comadres de Windsor",
+        "El sueño de una noche de verano",
+        "Mucho ruido y pocas nueces",
+        "La fierecilla domada",
+        "La tempestad",
+        "Noche de Reyes",
+        "Los dos hidalgos de Verona",
+        "Cuento de invierno",
+        "Bien está lo que bien acaba",
+        "Pericles, príncipe de Tiro",
+        "Los dos nobles caballeros",
+        "Troilo y Crésida"
+    ],
+    "Comedias de William Shakespeare",
+    "William Shakespeare",
+    ["drama", "comedia", "romance"],
+    "Obra teatral de William Shakespeare, perteneciente a sus comedias y piezas de clasificación mixta."
+);
+
+// Dramas históricos.
+anadirObras(
+    [
+        "El rey Juan",
+        "Ricardo II",
+        "Enrique IV, primera parte",
+        "Enrique IV, segunda parte",
+        "Enrique V",
+        "Enrique VI, primera parte",
+        "Enrique VI, segunda parte",
+        "Enrique VI, tercera parte",
+        "Ricardo III",
+        "Enrique VIII"
+    ],
+    "Dramas históricos de William Shakespeare",
+    "William Shakespeare",
+    ["drama", "historico"],
+    "Drama histórico inspirado en la historia de Inglaterra y en sus monarcas y conflictos políticos."
+);
+
+// Tragedias.
+anadirObras(
+    [
+        "Romeo y Julieta",
+        "Tito Andrónico",
+        "Julio César",
+        "Hamlet",
+        "Otelo",
+        "El rey Lear",
+        "Macbeth",
+        "Antonio y Cleopatra",
+        "Coriolano",
+        "Timón de Atenas"
+    ],
+    "Tragedias de William Shakespeare",
+    "William Shakespeare",
+    ["drama", "historico", "romance"],
+    "Tragedia de William Shakespeare sobre las pasiones, los conflictos, el poder y las decisiones humanas."
+);
+
+// Poemas y sonetos publicados como obras independientes.
+anadirObras(
+    [
+        "Venus y Adonis",
+        "La violación de Lucrecia",
+        "Sonetos",
+        "El fénix y la tórtola",
+        "La queja de una amante",
+        "El peregrino apasionado"
+    ],
+    "Poesía de William Shakespeare",
+    "William Shakespeare",
+    ["romance", "drama"],
+    "Poema o colección poética atribuida a William Shakespeare. Algunas atribuciones, como La queja de una amante y parte de El peregrino apasionado, son discutidas."
+);
