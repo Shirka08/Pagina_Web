@@ -1,5 +1,6 @@
 // Catálogo de Biblioteca Shade.
-// Cada volumen se genera como una entrada independiente.
+// Cada volumen de libro tiene una entrada independiente.
+// Cada manga tiene una única entrada por serie.
 // Las disponibilidades quedan pendientes de confirmar con el inventario real.
 
 const catalogo = [];
@@ -24,24 +25,22 @@ function anadirVolumenes(titulos, coleccion, autor, generos, sinopsis) {
     });
 }
 
-function anadirManga(nombre, cantidad, autor, generos, sinopsis) {
-    for (let numero = 1; numero <= cantidad; numero++) {
-        catalogo.push({
-            id: catalogo.length + 1,
-            titulo: nombre + " nº " + numero,
-            tipo: "manga",
-            autor: autor,
-            generos: generos,
-            coleccion: nombre,
-            numeroColeccion: numero,
-            sinopsis: sinopsis,
-            portada: "",
-            disponibilidad: {
-                fisica: "por confirmar",
-                digital: "por confirmar"
-            }
-        });
-    }
+function anadirManga(nombre, tomosColeccion, autor, generos, sinopsis) {
+    catalogo.push({
+        id: catalogo.length + 1,
+        titulo: nombre,
+        tipo: "manga",
+        autor: autor,
+        generos: generos,
+        coleccion: nombre,
+        tomosColeccion: tomosColeccion,
+        sinopsis: sinopsis,
+        portada: "",
+        disponibilidad: {
+            fisica: "por confirmar",
+            digital: "por confirmar"
+        }
+    });
 }
 
 // NOVELA
@@ -123,8 +122,8 @@ anadirVolumenes(
     "Nico di Angelo y sus aliados se enfrentan a nuevos peligros relacionados con el inframundo y el mundo de los monstruos."
 );
 
-// MANGAS. Se toma como referencia la edición publicada en España.
-// Los volúmenes se crean individualmente, con su número de colección.
+// MANGAS: una sola entrada por serie.
+// El número indica los tomos de la colección, no ejemplares disponibles en la biblioteca.
 anadirManga(
     "One Piece",
     114,
