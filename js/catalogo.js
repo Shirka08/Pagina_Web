@@ -189,3 +189,193 @@ anadirManga(
     ["comedia", "drama", "escolar"],
     "Eikichi Onizuka, antiguo pandillero, intenta convertirse en el mejor profesor de Japón con métodos poco convencionales."
 );
+
+
+// ======================================================
+// AGATHA CHRISTIE
+// Novelas y recopilaciones de relatos. Cada libro es
+// una entrada independiente; las series se identifican
+// únicamente cuando existe una colección real.
+// ======================================================
+
+function anadirObras(titulos, coleccion, autor, generos, sinopsis) {
+    titulos.forEach(function(titulo, indice) {
+        // Evita duplicar una obra que aparezca en más de una serie.
+        if (catalogo.some(function(libro) { return libro.titulo.toLowerCase() === titulo.toLowerCase(); })) {
+            return;
+        }
+
+        const libro = {
+            id: catalogo.length + 1,
+            titulo: titulo,
+            tipo: "libro",
+            autor: autor,
+            generos: generos,
+            coleccion: coleccion || "",
+            sinopsis: sinopsis,
+            portada: "",
+            disponibilidad: crearDisponibilidad(titulo)
+        };
+
+        if (coleccion) {
+            libro.numeroColeccion = indice + 1;
+        }
+
+        catalogo.push(libro);
+    });
+}
+
+const generosChristie = ["misterio", "crimen", "thriller"];
+const sinopsisChristie = "Una investigación llena de pistas, sospechosos y secretos que deberá resolverse antes de que salga a la luz la verdad.";
+
+// Hércules Poirot
+anadirObras([
+    "El misterioso caso de Styles", "Asesinato en el campo de golf",
+    "El asesinato de Roger Ackroyd", "Los cuatro grandes",
+    "El misterio del tren azul", "Peligro inminente",
+    "La muerte de Lord Edgware", "Asesinato en el Orient Express",
+    "Tragedia en tres actos", "Muerte en las nubes",
+    "El misterio de la guía de ferrocarriles", "Cartas sobre la mesa",
+    "Asesinato en Mesopotamia", "Muerte en el Nilo",
+    "El testigo mudo", "Asesinato en Bardsley Mews",
+    "Cita con la muerte", "Navidades trágicas",
+    "La muerte visita al dentista", "Un triste ciprés",
+    "Maldad bajo el sol", "Cinco cerditos",
+    "Sangre en la piscina", "Los trabajos de Hércules",
+    "Pleamares de la vida", "Ocho casos de Poirot",
+    "La señora McGinty ha muerto", "Después del funeral",
+    "El templete de Nasse-House", "Un gato en el palomar",
+    "El pudding de Navidad", "Los relojes",
+    "La tercera muchacha", "Las manzanas",
+    "Los elefantes pueden recordar", "Primeros casos de Poirot",
+    "Telón"
+], "Hércules Poirot", "Agatha Christie", generosChristie, sinopsisChristie);
+
+// Miss Marple
+anadirObras([
+    "Muerte en la vicaría", "Miss Marple y trece problemas",
+    "Un cadáver en la biblioteca", "El caso de los anónimos",
+    "Se anuncia un asesinato", "El truco de los espejos",
+    "Un puñado de centeno", "El tren de las 4:50",
+    "El espejo se rajó de lado a lado", "Misterio en el Caribe",
+    "En el hotel Bertram", "Némesis", "Un crimen dormido"
+], "Miss Marple", "Agatha Christie", generosChristie, sinopsisChristie);
+
+// Tommy y Tuppence
+anadirObras([
+    "El misterioso señor Brown", "Matrimonio de sabuesos",
+    "El misterio de Sans Souci", "El cuadro"
+], "Tommy y Tuppence", "Agatha Christie", generosChristie, sinopsisChristie);
+
+// Coronel Race
+anadirObras([
+    "El hombre del traje color castaño", "Cianuro espumoso"
+], "Coronel Race", "Agatha Christie", generosChristie, sinopsisChristie);
+
+// Superintendente Battle
+anadirObras([
+    "El secreto de Chimneys", "El misterio de las siete esferas",
+    "Matar es fácil", "Hacia cero"
+], "Superintendente Battle", "Agatha Christie", generosChristie, sinopsisChristie);
+
+// Novelas independientes de Agatha Christie
+anadirObras([
+    "El misterio de Sittaford", "La trayectoria del bumerán",
+    "Diez negritos", "La venganza de Nofret", "La casa torcida",
+    "Intriga en Bagdad", "Destino desconocido", "Inocencia trágica",
+    "Noche eterna", "Pasajero a Frankfurt"
+], "", "Agatha Christie", generosChristie, sinopsisChristie);
+
+// Recopilaciones de relatos
+anadirObras([
+    "El enigmático señor Quin", "Parker Pyne investiga",
+    "El misterio de Listerdale", "Problemas en Pollensa",
+    "Testigo de cargo", "Poirot investiga", "El misterio de la guía de ferrocarriles: relatos",
+    "Los perros de Riga"
+], "Relatos de Agatha Christie", "Agatha Christie", generosChristie, "Recopilación de relatos de misterio y detectives escritos por Agatha Christie.");
+
+// ======================================================
+// ARTHUR CONAN DOYLE
+// ======================================================
+
+const generosDoyle = ["misterio", "crimen", "aventura"];
+const sinopsisDoyle = "Una historia de investigación, aventura y observación en la que los detalles aparentemente insignificantes pueden resultar decisivos.";
+
+// Sherlock Holmes: cuatro novelas
+anadirObras([
+    "Estudio en escarlata", "El signo de los cuatro",
+    "El sabueso de los Baskerville", "El valle del terror"
+], "Sherlock Holmes", "Arthur Conan Doyle", generosDoyle, sinopsisDoyle);
+
+// Sherlock Holmes: recopilaciones de relatos
+anadirObras([
+    "Las aventuras de Sherlock Holmes", "Las memorias de Sherlock Holmes",
+    "El regreso de Sherlock Holmes", "Su última reverencia",
+    "El archivo de Sherlock Holmes"
+], "Relatos de Sherlock Holmes", "Arthur Conan Doyle", generosDoyle, "Recopilación de casos breves protagonizados por Sherlock Holmes y el doctor Watson.");
+
+// Profesor Challenger
+anadirObras([
+    "El mundo perdido", "La zona ponzoñosa", "La tierra de la niebla"
+], "Profesor Challenger", "Arthur Conan Doyle", ["aventura", "ciencia-ficcion", "misterio"], "El profesor Challenger se enfrenta a descubrimientos científicos extraordinarios y peligros inesperados.");
+
+// Brigadier Gerard
+anadirObras([
+    "Las hazañas del brigadier Gerard", "Las aventuras de Gerard"
+], "Brigadier Gerard", "Arthur Conan Doyle", ["aventura", "historico"], "Aventuras históricas protagonizadas por un oficial del ejército napoleónico.");
+
+// Otras novelas de Arthur Conan Doyle
+anadirObras([
+    "El misterio de Cloomber", "Micah Clarke", "La compañía blanca",
+    "Los hechos de Raffles Haw", "La gran sombra", "Los refugiados",
+    "El parásito", "Las cartas de Stark Munro", "Rodney Stone",
+    "Uncle Bernac", "La tragedia de Korosko", "Un dúo con coro ocasional",
+    "Sir Nigel", "La tragedia de Korosko"
+], "", "Arthur Conan Doyle", ["aventura", "historico", "drama"], "Novela de Arthur Conan Doyle fuera de las series de Sherlock Holmes y el profesor Challenger.");
+
+// Recopilaciones de relatos de otros personajes y temas
+anadirObras([
+    "El capitán del Polo y otros cuentos", "El experimento de Keinplatz y otros relatos",
+    "Mi amigo el asesino y otros misterios y aventuras", "La lámpara roja",
+    "La bandera verde y otros relatos", "Relatos alrededor del fuego",
+    "La última galera y otros relatos de tiempos pasados",
+    "¡Peligro! y otros relatos", "Cuentos de terror y misterio",
+    "El trato del capitán Sharkey y otros relatos de piratas",
+    "El hombre de Archangel y otros relatos de aventuras"
+], "Relatos de Arthur Conan Doyle", "Arthur Conan Doyle", ["misterio", "aventura", "terror"], "Recopilación de relatos de misterio, aventura y otros géneros escritos por Arthur Conan Doyle.");
+
+// ======================================================
+// ARSÈNE LUPIN, creado por Maurice Leblanc
+// ======================================================
+
+const generosLupin = ["misterio", "crimen", "aventura", "thriller"];
+const sinopsisLupin = "Arsène Lupin, el célebre ladrón de guante blanco, protagoniza una aventura de ingenio, disfraces, enigmas y persecuciones.";
+
+// Novelas y recopilaciones de relatos de Arsène Lupin
+anadirObras([
+    "Arsène Lupin, caballero ladrón",
+    "Arsène Lupin contra Herlock Sholmes",
+    "La aguja hueca",
+    "813",
+    "La doble vida de Arsène Lupin",
+    "Los tres crímenes de Arsène Lupin",
+    "El tapón de cristal",
+    "Las confidencias de Arsène Lupin",
+    "La esquirla de obús",
+    "El triángulo de oro",
+    "La isla de los treinta ataúdes",
+    "Los dientes del tigre",
+    "Los ocho golpes del reloj",
+    "La condesa de Cagliostro",
+    "El diente de Hércules Petitgris",
+    "La señorita de los ojos verdes",
+    "El hombre de piel de cabra",
+    "La agencia Barnett y compañía",
+    "La morada misteriosa",
+    "La Barre-y-va",
+    "El cabujón de esmeralda",
+    "La mujer de las dos sonrisas",
+    "Víctor, de la Brigada de Costumbres",
+    "Cagliostro se venga",
+    "Los mil millones de Arsène Lupin"
+], "Arsène Lupin", "Maurice Leblanc", generosLupin, sinopsisLupin);
