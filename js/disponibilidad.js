@@ -25,6 +25,7 @@ if (!contenido) {
         <h2>${contenido.titulo}</h2>
         <p>Autor: ${contenido.autor}</p>
         <p>Los enlaces abren búsquedas de esta lectura en las tiendas indicadas. Comprueba allí la edición, el formato y el stock.</p>
+        <p><a href="detalle.html?id=${contenido.id}">Volver a los detalles de esta lectura</a></p>
     `;
 
     // Mostrar enlaces digitales
