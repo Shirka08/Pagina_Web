@@ -1,6 +1,7 @@
 // Recoger el ID de la URL
 const parametros = new URLSearchParams(window.location.search);
 const id = Number(parametros.get("id"));
+const origen = parametros.get("origen") || "";
 
 // Buscar la lectura seleccionada
 const contenido = catalogo.find(function(elemento) {
@@ -25,7 +26,7 @@ if (!contenido) {
         <h2>${contenido.titulo}</h2>
         <p>Autor: ${contenido.autor}</p>
         <p>Los enlaces abren búsquedas de esta lectura en las tiendas indicadas. Comprueba allí la edición, el formato y el stock.</p>
-        <p><a href="detalle.html?id=${contenido.id}">Volver a los detalles de esta lectura</a></p>
+        <p><a href="detalle.html?id=${contenido.id}&origen=${encodeURIComponent(origen)}">Volver a los detalles de esta lectura</a></p>
     `;
 
     // Mostrar enlaces digitales
