@@ -51,7 +51,7 @@ if (encontrados.length === 0) {
             <p>Autor: ${contenido.autor}</p>
             <p>Géneros: ${contenido.generos.join(", ")}</p>
             ${informacionColeccion}
-            <a href="detalle.html?id=${contenido.id}">Ver más</a>
+            <a href="detalle.html?id=${contenido.id}&origen=${encodeURIComponent(window.location.search)}">Ver más</a>
         `;
 
         contenedor.appendChild(tarjeta);
