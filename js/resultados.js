@@ -34,12 +34,16 @@ if (encontrados.length === 0) {
             ? `<img src="${contenido.portada}" alt="Portada de ${contenido.titulo}">`
             : "";
 
+        const informacionColeccion = contenido.tipo === "manga"
+            ? `<p>Colección: ${contenido.coleccion}</p>`
+            : `<p>Colección: ${contenido.coleccion} nº ${contenido.numeroColeccion}</p>`;
+
         tarjeta.innerHTML = `
             ${imagen}
             <h3>${contenido.titulo}</h3>
             <p>Autor: ${contenido.autor}</p>
             <p>Géneros: ${contenido.generos.join(", ")}</p>
-            <p>Colección: ${contenido.coleccion} nº ${contenido.numeroColeccion}</p>
+            ${informacionColeccion}
             <a href="detalle.html?id=${contenido.id}">Ver más</a>
         `;
 
