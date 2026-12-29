@@ -1,6 +1,5 @@
 // Recoger el ID de la URL
 const parametros = new URLSearchParams(window.location.search);
-
 const id = Number(parametros.get("id"));
 
 // Buscar el contenido en el catálogo
@@ -12,23 +11,23 @@ const contenido = catalogo.find(function(elemento) {
 const detalle = document.getElementById("detalle");
 
 if (contenido) {
+    const imagen = contenido.portada
+        ? `<img src="${contenido.portada}" alt="Portada de ${contenido.titulo}">`
+        : "";
 
     detalle.innerHTML = `
-        <img src="${contenido.portada}" alt="${contenido.titulo}">
-
+        ${imagen}
         <h2>${contenido.titulo}</h2>
-
         <p>Tipo: ${contenido.tipo}</p>
-
         <p>Autor: ${contenido.autor}</p>
-
         <p>Géneros: ${contenido.generos.join(", ")}</p>
-
-        <p>${contenido.sinopsis}</p>
+        <p>Colección: ${contenido.coleccion}</p>
+        <p>Número de colección: ${contenido.numeroColeccion}</p>
+        <p>Sinopsis: ${contenido.sinopsis}</p>
+        <h3>Disponibilidad</h3>
+        <p>Física: ${contenido.disponibilidad.fisica}</p>
+        <p>Digital: ${contenido.disponibilidad.digital}</p>
     `;
-
 } else {
-
     detalle.textContent = "Contenido no encontrado.";
-
 }
