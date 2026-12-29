@@ -28,9 +28,7 @@ if (contenido) {
         <p>Colección: ${contenido.coleccion}</p>
         ${informacionColeccion}
         <p>Sinopsis: ${contenido.sinopsis}</p>
-        <h3>Disponibilidad</h3>
-        <p>Física: ${contenido.disponibilidad.fisica}</p>
-        <p>Digital: ${contenido.disponibilidad.digital}</p>
+        <p><a href="disponibilidad.html?id=${contenido.id}">Dónde encontrarlo</a></p>
     `;
 } else {
     detalle.textContent = "Contenido no encontrado.";
