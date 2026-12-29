@@ -18,8 +18,15 @@ const encontrados = catalogo.filter(function(contenido) {
 });
 
 // Mostrar el título
+const nombresTipo = {
+    libro: "Libros",
+    comic: "Cómics",
+    manga: "Mangas",
+    teatro: "Obras de teatro"
+};
+
 document.getElementById("titulo-resultados").textContent =
-    "Resultados: " + (tipo === "libro" ? "Libros" : "Mangas");
+    "Resultados: " + (nombresTipo[tipo] || tipo);
 
 // Mostrar los contenidos
 const contenedor = document.getElementById("resultados");
