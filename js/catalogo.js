@@ -191,6 +191,31 @@ anadirManga(
 );
 
 
+// Añade obras teatrales con tipo propio para que no aparezcan
+// al filtrar el catálogo de libros.
+function anadirTeatro(titulos, coleccion, autor, generos, sinopsis) {
+    titulos.forEach(function(titulo, indice) {
+        if (catalogo.some(function(obra) {
+            return obra.titulo.toLowerCase() === titulo.toLowerCase();
+        })) {
+            return;
+        }
+
+        catalogo.push({
+            id: catalogo.length + 1,
+            titulo: titulo,
+            tipo: "teatro",
+            autor: autor,
+            generos: generos,
+            coleccion: coleccion || "",
+            numeroColeccion: coleccion ? indice + 1 : null,
+            sinopsis: sinopsis,
+            portada: "",
+            disponibilidad: crearDisponibilidad(titulo)
+        });
+    });
+}
+
 // ======================================================
 // AGATHA CHRISTIE
 // Novelas y recopilaciones de relatos. Cada libro es
@@ -736,7 +761,7 @@ anadirObras(
 // ======================================================
 
 // Comedias y obras de clasificación mixta.
-anadirObras(
+anadirTeatro(
     [
         "A buen fin no hay mal principio",
         "A vuestro gusto",
@@ -765,7 +790,7 @@ anadirObras(
 );
 
 // Dramas históricos.
-anadirObras(
+anadirTeatro(
     [
         "El rey Juan",
         "Ricardo II",
@@ -785,7 +810,7 @@ anadirObras(
 );
 
 // Tragedias.
-anadirObras(
+anadirTeatro(
     [
         "Romeo y Julieta",
         "Tito Andrónico",
@@ -805,7 +830,7 @@ anadirObras(
 );
 
 // Poemas y sonetos publicados como obras independientes.
-anadirObras(
+anadirTeatro(
     [
         "Venus y Adonis",
         "La violación de Lucrecia",
