@@ -378,3 +378,34 @@ anadirObras([
     "Cagliostro se venga",
     "Los mil millones de Arsène Lupin"
 ], "Arsène Lupin", "Maurice Leblanc", generosLupin, sinopsisLupin);
+
+
+// ======================================================
+// JANE AUSTEN
+// Novelas, novela corta y obras inacabadas.
+// ======================================================
+
+const generosAusten = ["romance", "drama"];
+const sinopsisAusten = "Una novela de Jane Austen sobre las relaciones, las convenciones sociales, la familia y las decisiones personales en la Inglaterra de su época.";
+
+// Las seis novelas completas publicadas en vida o póstumamente
+anadirObras([
+    "Sentido y sensibilidad",
+    "Orgullo y prejuicio",
+    "Mansfield Park",
+    "Emma",
+    "La abadía de Northanger",
+    "Persuasión"
+], "", "Jane Austen", generosAusten, sinopsisAusten);
+
+// Novela corta y obras inacabadas
+anadirObras([
+    "Lady Susan",
+    "Los Watson",
+    "Sanditon"
+], "", "Jane Austen", generosAusten, "Obra breve o inacabada de Jane Austen. Los Watson y Sanditon quedaron sin terminar.");
+
+// Escritos juveniles y relatos
+anadirObras([
+    "Amor y amistad y otros escritos"
+], "Escritos juveniles de Jane Austen", "Jane Austen", ["comedia", "drama"], "Recopilación de relatos y escritos juveniles de Jane Austen, con sátira y humor.");
