@@ -1,6 +1,7 @@
 // Recoger el ID de la URL
 const parametros = new URLSearchParams(window.location.search);
 const id = Number(parametros.get("id"));
+const origen = parametros.get("origen") || "";
 
 // Buscar el contenido en el catálogo
 const contenido = catalogo.find(function(elemento) {
@@ -37,7 +38,7 @@ if (contenido) {
         <p>Colección: ${contenido.coleccion}</p>
         ${informacionColeccion}
         <p>Sinopsis: ${contenido.sinopsis}</p>
-        <p><a href="disponibilidad.html?id=${contenido.id}">Dónde encontrarlo</a></p>
+        <p><a href="disponibilidad.html?id=${contenido.id}&origen=${encodeURIComponent(origen)}">Dónde encontrarlo</a></p>
     `;
 } else {
     detalle.textContent = "Contenido no encontrado.";
