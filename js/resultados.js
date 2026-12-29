@@ -6,53 +6,43 @@ const generos = parametros.getAll("genero");
 
 // Filtrar el catálogo
 const encontrados = catalogo.filter(function(contenido) {
-
-    // Comprobar el tipo
     const mismoTipo = contenido.tipo === tipo;
 
-    // Comprobar los géneros
+    // Si se eligen varios géneros, basta con que coincida uno.
     const mismoGenero = generos.length === 0 ||
         contenido.generos.some(function(genero) {
             return generos.includes(genero);
         });
 
     return mismoTipo && mismoGenero;
-
 });
 
 // Mostrar el título
 document.getElementById("titulo-resultados").textContent =
-    "Resultados: " + tipo;
+    "Resultados: " + (tipo === "libro" ? "Libros" : "Mangas");
 
 // Mostrar los contenidos
 const contenedor = document.getElementById("resultados");
 
 if (encontrados.length === 0) {
-
     contenedor.textContent = "No se han encontrado resultados.";
-
 } else {
-
     encontrados.forEach(function(contenido) {
-
         const tarjeta = document.createElement("article");
 
+        const imagen = contenido.portada
+            ? `<img src="${contenido.portada}" alt="Portada de ${contenido.titulo}">`
+            : "";
+
         tarjeta.innerHTML = `
-            <img src="${contenido.portada}" alt="${contenido.titulo}">
-
+            ${imagen}
             <h3>${contenido.titulo}</h3>
-
             <p>Autor: ${contenido.autor}</p>
-
             <p>Géneros: ${contenido.generos.join(", ")}</p>
-
-            <a href="detalle.html?id=${contenido.id}">
-                Ver más
-            </a>
+            <p>Colección: ${contenido.coleccion} nº ${contenido.numeroColeccion}</p>
+            <a href="detalle.html?id=${contenido.id}">Ver más</a>
         `;
 
         contenedor.appendChild(tarjeta);
-
     });
-
 }
