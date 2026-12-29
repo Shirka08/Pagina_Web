@@ -409,3 +409,221 @@ anadirObras([
 anadirObras([
     "Amor y amistad y otros escritos"
 ], "Escritos juveniles de Jane Austen", "Jane Austen", ["comedia", "drama"], "Recopilación de relatos y escritos juveniles de Jane Austen, con sátira y humor.");
+
+
+// ======================================================
+// OTRAS NOVELAS SOLICITADAS
+// ======================================================
+
+// León Tolstói
+anadirObras(
+    ["Ana Karenina"],
+    "",
+    "León Tolstói",
+    ["drama", "romance", "historico"],
+    "La historia de Ana, cuyas decisiones y relaciones chocan con las convenciones sociales de la Rusia del siglo XIX."
+);
+
+// Leopoldo Alas, Clarín
+anadirObras(
+    ["La Regenta"],
+    "",
+    "Leopoldo Alas, «Clarín»",
+    ["drama", "romance"],
+    "Novela ambientada en Vetusta que retrata la sociedad provinciana y los conflictos personales de Ana Ozores."
+);
+
+// Alexandre Dumas: saga de D'Artagnan
+anadirObras(
+    ["Los tres mosqueteros", "Veinte años después", "El vizconde de Bragelonne"],
+    "Saga de D'Artagnan",
+    "Alexandre Dumas",
+    ["aventura", "historico", "accion"],
+    "Las aventuras de D'Artagnan y los mosqueteros en la Francia del siglo XVII."
+);
+
+// Patrick Süskind
+anadirObras(
+    ["El perfume: historia de un asesino"],
+    "",
+    "Patrick Süskind",
+    ["misterio", "drama", "historico", "thriller"],
+    "En la Francia del siglo XVIII, Jean-Baptiste Grenouille posee un olfato extraordinario y desarrolla una obsesión por los aromas."
+);
+
+// Bernard Cornwell: Sajones, vikingos y normandos
+anadirObras(
+    [
+        "Northumbria, el último reino",
+        "Svein, el del caballo blanco",
+        "Los señores del norte",
+        "La canción de la espada",
+        "La tierra en llamas",
+        "Muerte de reyes",
+        "Uhtred, el pagano",
+        "El trono vacante",
+        "Guerreros de la tormenta",
+        "El portador de la llama",
+        "La guerra del lobo",
+        "La espada de los reyes",
+        "El señor de la guerra"
+    ],
+    "Sajones, vikingos y normandos",
+    "Bernard Cornwell",
+    ["historico", "aventura", "accion"],
+    "Saga histórica protagonizada por Uhtred de Bebbanburg, en una Inglaterra dividida por los conflictos entre sajones y vikingos."
+);
+
+// Andrew Roberts
+anadirObras(
+    ["Napoleón y Wellington"],
+    "",
+    "Andrew Roberts",
+    ["historico"],
+    "Estudio histórico sobre las vidas, las campañas y la rivalidad entre Napoleón Bonaparte y el duque de Wellington."
+);
+
+// Benito Pérez Galdós
+anadirObras(
+    ["Fortunata y Jacinta"],
+    "",
+    "Benito Pérez Galdós",
+    ["drama", "romance", "historico"],
+    "Novela ambientada en el Madrid del siglo XIX que entrelaza las vidas de dos mujeres de distinto entorno social."
+);
+
+// ======================================================
+// JULIO VERNE
+// Novelas, obras póstumas y relatos publicados en libro.
+// ======================================================
+
+const generosVerne = ["aventura", "ciencia-ficcion", "historico"];
+const sinopsisVerne = "Una aventura de Julio Verne que combina exploración, descubrimientos científicos, viajes y desafíos extraordinarios.";
+
+// Los Viajes extraordinarios: novelas publicadas durante su vida.
+// Miguel Strogoff ya se encuentra incluido aquí.
+anadirObras(
+    [
+        "Cinco semanas en globo",
+        "Viaje al centro de la Tierra",
+        "De la Tierra a la Luna",
+        "Las aventuras del capitán Hatteras",
+        "Los hijos del capitán Grant",
+        "Veinte mil leguas de viaje submarino",
+        "Alrededor de la Luna",
+        "Una ciudad flotante",
+        "Aventuras de tres rusos y tres ingleses en el África austral",
+        "La vuelta al mundo en ochenta días",
+        "El país de las pieles",
+        "La isla misteriosa",
+        "El Chancellor",
+        "Miguel Strogoff",
+        "Las Indias negras",
+        "Héctor Servadac",
+        "Un capitán de quince años",
+        "Las tribulaciones de un chino en China",
+        "Los quinientos millones de la begún",
+        "La casa de vapor",
+        "La jangada",
+        "El rayo verde",
+        "Escuela de Robinsones",
+        "Kerabán el testarudo",
+        "El archipiélago en llamas",
+        "La estrella del sur",
+        "Matías Sandorf",
+        "Robur el conquistador",
+        "Un billete de lotería",
+        "Norte contra sur",
+        "El camino de Francia",
+        "Dos años de vacaciones",
+        "Familia sin nombre",
+        "El secreto de Maston",
+        "César Cascabel",
+        "Mistress Branican",
+        "El castillo de los Cárpatos",
+        "Claudio Bombarnac",
+        "Aventuras de un niño irlandés",
+        "Maravillosas aventuras de Antifer",
+        "La isla de hélice",
+        "Ante la bandera",
+        "Los viajes de Clovis Dardentor",
+        "La esfinge de los hielos",
+        "El soberbio Orinoco",
+        "El testamento de un excéntrico",
+        "Segunda patria",
+        "El pueblo aéreo",
+        "Las historias de Juan María Cabidoulin",
+        "Los hermanos Kip",
+        "Los piratas del Halifax",
+        "Un drama en Livonia",
+        "Dueño del mundo",
+        "La invasión del mar"
+    ],
+    "Los viajes extraordinarios",
+    "Julio Verne",
+    generosVerne,
+    sinopsisVerne
+);
+
+// Novelas publicadas póstumamente o editadas tras su muerte.
+anadirObras(
+    [
+        "Viaje maldito por Inglaterra y Escocia",
+        "El tío Robinson",
+        "Un cura en 1839",
+        "París en el siglo XX"
+    ],
+    "Obras póstumas de Julio Verne",
+    "Julio Verne",
+    generosVerne,
+    "Obra de Julio Verne publicada después de su muerte."
+);
+
+// Novelas publicadas después de su muerte y revisadas o modificadas por Michel Verne.
+// Se indica la colaboración para no atribuirle a Julio Verne una versión íntegramente suya.
+anadirObras(
+    [
+        "El faro del fin del mundo",
+        "El volcán de oro",
+        "La agencia Thompson y Cía.",
+        "La caza del meteoro",
+        "El piloto del Danubio",
+        "Los náufragos del Jonathan",
+        "El secreto de Wilhelm Storitz",
+        "La impresionante aventura de la misión Barsac"
+    ],
+    "Obras póstumas revisadas por Michel Verne",
+    "Julio Verne y Michel Verne",
+    generosVerne,
+    "Novela basada en manuscritos de Julio Verne y publicada en una versión editada o revisada por su hijo Michel Verne."
+);
+
+// Novelas cortas y relatos de Julio Verne publicados en recopilaciones.
+anadirObras(
+    [
+        "El conde de Chanteleine",
+        "Los forzadores de bloqueos: de Glasgow a Charleston",
+        "El doctor Ox",
+        "Maese Zacarías",
+        "Una invernada entre los hielos",
+        "Una ciudad ideal",
+        "Un drama en México",
+        "Martín Paz",
+        "Los amotinados de la Bounty",
+        "Diez horas de caza",
+        "Frritt-Flacc",
+        "Gil Braltar",
+        "En el siglo XXIX: la jornada de un periodista americano en 2889",
+        "La familia Ratón",
+        "El señor Re Sostenido y la señorita Mi Bemol",
+        "El matrimonio del señor Anselmo de los Tilos",
+        "San Carlos",
+        "Edom",
+        "Sitio a Roma",
+        "Pierre-Jean"
+    ],
+    "Relatos y novelas cortas de Julio Verne",
+    "Julio Verne",
+    ["aventura", "ciencia-ficcion", "misterio"],
+    "Relato o novela corta de Julio Verne, publicado originalmente en prensa o reunido posteriormente en recopilaciones."
+);
