@@ -5,6 +5,38 @@
 
 const catalogo = [];
 
+// Enlaces de búsqueda en tiendas. Abren resultados para el título concreto;
+// no garantizan que el producto esté en stock.
+function crearDisponibilidad(titulo) {
+    const consulta = encodeURIComponent('"' + titulo + '"');
+    return {
+        digital: [
+            {
+                nombre: "Casa del Libro (eBook)",
+                enlace: "https://www.google.com/search?q=" + encodeURIComponent('site:casadellibro.com/ebook "' + titulo + '"')
+            },
+            {
+                nombre: "Fnac / Kobo (digital)",
+                enlace: "https://www.google.com/search?q=" + encodeURIComponent('site:fnac.es "' + titulo + '" ebook OR eBook')
+            }
+        ],
+        fisico: [
+            {
+                nombre: "Casa del Libro",
+                enlace: "https://www.google.com/search?q=" + encodeURIComponent('site:casadellibro.com "' + titulo + '"')
+            },
+            {
+                nombre: "Fnac",
+                enlace: "https://www.google.com/search?q=" + encodeURIComponent('site:fnac.es "' + titulo + '"')
+            },
+            {
+                nombre: "Agapea",
+                enlace: "https://www.google.com/search?q=" + encodeURIComponent('site:agapea.com "' + titulo + '"')
+            }
+        ]
+    };
+}
+
 function anadirVolumenes(titulos, coleccion, autor, generos, sinopsis) {
     titulos.forEach(function(titulo, indice) {
         catalogo.push({
@@ -17,10 +49,7 @@ function anadirVolumenes(titulos, coleccion, autor, generos, sinopsis) {
             numeroColeccion: indice + 1,
             sinopsis: sinopsis,
             portada: "",
-            disponibilidad: {
-                fisica: "por confirmar",
-                digital: "por confirmar"
-            }
+            disponibilidad: crearDisponibilidad(titulo)
         });
     });
 }
@@ -36,10 +65,7 @@ function anadirManga(nombre, tomosColeccion, autor, generos, sinopsis) {
         tomosColeccion: tomosColeccion,
         sinopsis: sinopsis,
         portada: "",
-        disponibilidad: {
-            fisica: "por confirmar",
-            digital: "por confirmar"
-        }
+        disponibilidad: crearDisponibilidad(nombre)
     });
 }
 
