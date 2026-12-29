@@ -40,6 +40,11 @@ if (contenido) {
         <p>Sinopsis: ${contenido.sinopsis}</p>
         <p><a href="disponibilidad.html?id=${contenido.id}&origen=${encodeURIComponent(origen)}">Dónde encontrarlo</a></p>
     `;
+
+    // Volver a la búsqueda original, conservando tipo y géneros.
+    document.getElementById("volver-resultados").href = origen
+        ? "resultados.html" + origen
+        : "index.html";
 } else {
     detalle.textContent = "Contenido no encontrado.";
 }
